@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Link Collection</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Smart Link Collection</h1>
+        <span class="subtitle">by Ardgin</span>
+      </div>
+      <button id="saveCurrentBtn" class="btn-primary" title="Save active tab">+ Save Tab</button>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search saved links..." />
+      <div class="tabs">
+        <button class="tab active" data-filter="All">All</button>
+        <button class="tab" data-filter="Video">Video</button>
+        <button class="tab" data-filter="Dev">Dev</button>
+        <button class="tab" data-filter="Docs">Docs</button>
+        <button class="tab" data-filter="Article">Article</button>
+        <button class="tab" data-filter="Archived">Archive</button>
+      </div>
+    </div>
+
+    <div class="settings-bar">
+      <label class="toggle-label">
+        <input type="checkbox" id="autoArchiveToggle" checked />
+        <span>Auto-archive when opened</span>
+      </label>
+      <div class="io-actions">
+        <button id="exportBtn" class="btn-ghost" title="Export JSON">Export</button>
+        <button id="importBtn" class="btn-ghost" title="Import JSON">Import</button>
+        <input type="file" id="importFile" accept=".json" hidden />
+      </div>
+    </div>
+
+    <ul id="linkList" class="link-list"></ul>
+    <div id="emptyState" class="empty-state hidden">No links found in this view.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
