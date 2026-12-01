@@ -2,12 +2,13 @@
   "manifest_version": 3,
   "name": "Smart Link Collection",
   "version": "1.0.0",
-  "description": "Smart Link Collection manager with automatic categorization and cleanup. Created by Ardgin.",
+  "description": "Smart Read & Watch It Later manager with automatic categorization and cleanup. Created by Ardgin.",
   "author": "Ardgin",
   "permissions": [
     "storage",
     "tabs",
-    "contextMenus"
+    "contextMenus",
+    "clipboardRead"
   ],
   "action": {
     "default_popup": "popup.html",
